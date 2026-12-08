@@ -10,7 +10,6 @@ Python / EdgeSimPy implementation of resource-aware local-first task offloading 
 - `Plotting_Package/data/`: tables regenerated from archived evidence, including individual runs and optimality records.
 - `Plotting_Package/plot_results.py`: figure generation from these tables.
 - `figures/`: regenerated figures in PNG, PDF and SVG. Figure filenames are identifiers; numbering in the report may differ. The optional weight plot is omitted; weight results remain in the tables.
-- `Arrival_Trial/run_arrival_trial.py`: isolated supplementary arrival-model experiment.
 - `test_final_topology.py`: counted structure checks and optional EdgeSimPy runtime probes for all four networks.
 - `test_c200_runtime.py`: the standalone eight-check C200 runtime probe.
 - `CODE_AUDIT.json`, `CLEANUP_NOTES.md`: preparation changes and file checksums.
@@ -66,7 +65,6 @@ python -u .\run_report_experiments.py --experiment parameters
 python -u .\run_report_experiments.py --experiment weights
 python -u .\run_report_experiments.py --experiment workload
 python -u .\run_report_experiments.py --experiment optimality
-python -u .\run_report_experiments.py --experiment arrival
 ```
 
 For a reduced check: `python .\run_report_experiments.py --experiment comparison --smoke`. Smoke outputs are not statistical evidence.
