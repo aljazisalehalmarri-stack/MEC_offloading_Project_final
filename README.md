@@ -80,7 +80,7 @@ For a reduced check: `python .\run_report_experiments.py --experiment comparison
 | Weights | C20/C200, five weight settings, five seeds | 50 |
 | Workload | C100, 20/50/100/200 tasks, five seeds | 20 |
 | Optimality | Four networks, five seeds | 20 |
-| Arrival | C20/C200, five edge policies, three models, seeds 11/42 | 60 |
+
 
 The five-seed set is 11,22,33,44,55; the three-seed set is 11,22,33. The two seeds within a pair have the same numeric value. Fixed-seed repetitions characterize host timing variation; different-seed runs change arrivals and optimizer initialization together.
 
